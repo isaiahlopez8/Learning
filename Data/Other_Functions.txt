@@ -1,0 +1,109 @@
+==============================================================
+loc() and iloc()
+=================
+The loc() is used to select a range of rows and/or a subset of
+columns.
+Ex: titanic.loc[0:5,["pclass","age"]] returns a dataframe
+containing the first 6 rows and the columns pclass and age of
+the titanic data set.
+
+
+The iloc() is used to select a range of rows and/or columns.
+Ex: titanic.iloc[0:5,0:5] returns a DataFrame containing the
+first 5 rows and the first 5 columns of the titanic data set.
+
+
+==============================================================
+mean()
+=======
+import pandas as pd
+
+scores = pd.read_csv('http://data-analytics.zybooks.com/ExamScores.csv')
+
+# Prints the first few lines of data
+print(scores.head())
+
+# Prints the mean for each exam
+print(scores.mean())
+
+# Prints the mean for Exam1 only
+print(scores[['Exam1']].mean())
+
+# Prints the means for Exam1 and Exam2
+print(scores[['Exam1', 'Exam2']].mean())
+
+==============================================================
+median()
+=======
+
+import pandas as pd
+
+# Loads the ExamScores dataset
+scores = pd.read_csv('http://data-analytics.zybooks.com/ExamScores.csv')
+
+# Prints the median for each exam
+print(scores.median())
+
+# Prints the median for Exam1 only
+print(scores[['Exam1']].median())
+
+==============================================================
+mode()
+======
+
+import pandas as pd
+
+# Loads the ExamScores dataset
+scores = pd.read_csv('http://data-analytics.zybooks.com/ExamScores.csv')
+
+# Prints the mode(s) for each exam
+print(scores.mode())
+
+# Prints the mode(s) for Exam1 only
+print(scores[['Exam1']].mode())
+
+==============================================================
+std() and var()
+===============
+import pandas as pd
+
+# Loads the ExamScores dataset
+scores = pd.read_csv('http://data-analytics.zybooks.com/ExamScores.csv')
+
+# Prints the standard deviation for each exam
+print(scores.std())
+
+# Prints the standard deviation for Exam1 only
+print(scores[['Exam1']].std()) 
+
+# Prints the variance for each exam
+print(scores.var())
+
+# Prints the variance for Exam1 only
+print(scores[['Exam1']].var())
+-------------------------------------------------
+Example: #Run the Program to see.
+
+import pandas as pd
+rent = pd.read_csv('http://data-analytics.zybooks.com/rent.csv')
+print(rent)
+
+print(rent.std())
+
+print(rent.var())
+
+==============================================================
+mad()
+======
+import pandas as pd
+
+# Loads the ExamScores dataset
+scores = pd.read_csv('http://data-analytics.zybooks.com/ExamScores.csv')
+
+# Prints the mean absolute deviation of all scores
+print(scores.mad())
+
+# Prints the mean absolute deviation of Exam 1
+print(scores['Exam1'].mad())
+
+==============================================================

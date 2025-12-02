@@ -1,0 +1,22 @@
+DataFrame.attributes                    Description of Output
+==============================================================
+axes...................................Index and column labels
+columns................................Column labels
+dtypes.................................Data types of values in each column
+index..................................Index labels
+shape..................................Ordered pair that ghives the number of rows and columns
+size...................................Number of values in the DataFrame
+values.................................Values in the DataFrame
+
+
+
+
+
+DataFrame.method                        Description of Output
+==============================================================
+describe().............................Summary statistics for numerical columns
+head(),tail()..........................First/last 5 rows in the DataFrame
+min(),max()............................Minimum/maximum of values in a numerical column
+mean(),median()........................Mean/median of values in a numerical column
+sample()...............................Random row
+std()..................................Standard deviation of values in a numerical column
